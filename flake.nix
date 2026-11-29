@@ -47,6 +47,8 @@
       inputs.nixpkgs-lib.follows = "nixpkgs";
     };
 
+    rex.url = "https://pkgs.superlogical.com/rex/nix/snapshot.tar.gz";
+
     # Includes the Nixvim, Nixpkgs, and Neovim overlay revisions it was tested with.
     nvim-config.url = "github:Devin-Yeung/nvim.nix";
   };

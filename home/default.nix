@@ -17,6 +17,7 @@
     ./utils.nix
     ./comma.nix
     ./mold.nix
+    ./rex.nix
   ];
 
   home.username = "ycg";
