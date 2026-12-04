@@ -15,11 +15,11 @@
   };
 
   inputs = {
-    nixpkgs.url = "https://flakehub.com/f/NixOS/nixpkgs/0.2605.*.tar.gz";
+    nixpkgs.url = "https://flakehub.com/f/NixOS/nixpkgs/0.2611.*.tar.gz";
     nixpkgs-nightly.url = "https://flakehub.com/f/NixOS/nixpkgs/0.1.*.tar.gz";
 
     home-manager = {
-      url = "https://flakehub.com/f/nix-community/home-manager/0.2605.*.tar.gz";
+      url = "https://flakehub.com/f/nix-community/home-manager/0.2611.*.tar.gz";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
