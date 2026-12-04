@@ -3,6 +3,7 @@
 {
   # Keep the cursor preference independent of app themes and fonts.
   home.pointerCursor = {
+    enable = true;
     name = "macOS";
     package = pkgs.apple-cursor;
     size = 24;

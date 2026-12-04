@@ -18,10 +18,10 @@ in
 {
   programs.rofi = {
     enable = true;
-    terminal = "ghostty";
-    font = "sans-serif 15";
     theme = ./rofi.rasi;
-    extraConfig = {
+    settings = {
+      terminal = "ghostty";
+      font = "sans-serif 15";
       show-icons = true;
       icon-theme = "Adwaita";
       drun-display-format = "{name}";

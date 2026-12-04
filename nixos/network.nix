@@ -6,9 +6,9 @@
     enable = true;
     # Resolve other `.local` names from this machine too.
     nssmdns4 = true;
-    publish = {
-      enable = true;
-      addresses = true;
+    settings.publish = {
+      disable-publishing = false;
+      publish-addresses = true;
     };
   };
 
